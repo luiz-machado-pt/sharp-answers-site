@@ -144,17 +144,26 @@ section { padding: 104px 0; border-top: 1px solid var(--line); }
 /* contact */
 .cgrid { display: grid; gap: 40px; margin-top: 56px; }
 @media (min-width: 900px) { .cgrid { grid-template-columns: .8fr 1.2fr; gap: 64px; } }
-.clist { border-top: 1px solid var(--line); }
-.citem { display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); text-decoration: none; font-size: 15.5px; }
-.citem span { color: var(--muted); font-size: 14px; }
-form.cform { display: grid; gap: 16px; }
+.clist { display: grid; gap: 12px; align-content: start; }
+.citem { display: flex; align-items: center; gap: 16px; padding: 18px 20px; background: #fff; border: 1px solid var(--line); border-radius: 18px; text-decoration: none; color: var(--ink); transition: border-color .2s ease, transform .2s ease; }
+a.citem:hover { border-color: #C9CDD8; transform: translateY(-1px); }
+.citem .ci { flex: none; width: 42px; height: 42px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
+.citem .ci svg { width: 20px; height: 20px; }
+.citem .ct { display: grid; gap: 3px; min-width: 0; }
+.citem .ct small { font-size: 12.5px; color: var(--muted); font-weight: 500; letter-spacing: .02em; }
+.citem .ct b { font-weight: 500; font-size: 15.5px; overflow-wrap: anywhere; }
+form.cform { display: grid; gap: 18px; background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 28px 22px; box-shadow: 0 30px 60px -40px rgba(11, 16, 32, .25); }
+@media (min-width: 620px) { form.cform { padding: 36px; } }
 .cform label { font-size: 13.5px; font-weight: 500; display: grid; gap: 8px; color: var(--ink2); }
-.cform input, .cform select, .cform textarea { font: 400 15.5px var(--body); padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line2); background: #fff; color: var(--ink); outline: none; }
-.cform input:focus, .cform select:focus, .cform textarea:focus { border-color: var(--ink); }
-.cform textarea { min-height: 130px; resize: vertical; }
-.cform .row2 { display: grid; gap: 16px; }
+.cform input, .cform select, .cform textarea { font: 400 16px var(--body); width: 100%; box-sizing: border-box; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line2); background: var(--wash); color: var(--ink); outline: none; transition: border-color .2s ease, background .2s ease, box-shadow .2s ease; -webkit-appearance: none; appearance: none; }
+.cform select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%237A8094' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; padding-right: 40px; }
+.cform input:focus, .cform select:focus, .cform textarea:focus { border-color: var(--accent); background-color: #fff; box-shadow: 0 0 0 4px var(--accent-soft); }
+.cform textarea { min-height: 140px; resize: vertical; }
+.cform .row2 { display: grid; gap: 18px; }
 @media (min-width: 620px) { .cform .row2 { grid-template-columns: 1fr 1fr; } }
-.cform .btn { justify-self: start; }
+.cform .btn { width: 100%; justify-content: center; height: 52px; }
+@media (min-width: 620px) { .cform .btn { width: auto; justify-self: start; } }
+.cform .fnote { font-size: 13px; color: var(--muted); margin: -4px 0 0; }
 
 footer { border-top: 1px solid var(--line); padding: 40px 0 48px; font-size: 13.5px; color: var(--muted); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between; }
@@ -325,16 +334,16 @@ footer a { color: rgba(255,255,255,.75); }
   <p class="lead">A short message is enough. We usually answer within one working day.</p>
   <div class="cgrid">
     <div class="clist">
-      <a class="citem" href="mailto:info@sharp-answers.com">info@sharp-answers.com <span>Services</span></a>
-      <a class="citem" href="mailto:support@sharp-answers.com">support@sharp-answers.com <span>Learning products</span></a>
-      <div class="citem">Lisbon, Portugal <span>Location</span></div>
+      <a class="citem" href="mailto:info@sharp-answers.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span><span class="ct"><small>Services</small><b>info@sharp-answers.com</b></span></a>
+      <a class="citem" href="mailto:support@sharp-answers.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 1 4 17.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg></span><span class="ct"><small>Learning products</small><b>support@sharp-answers.com</b></span></a>
+      <div class="citem"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ct"><small>Location</small><b>Lisbon, Portugal</b></span></div>
     </div>
     <form class="cform" id="cform">
       <div class="row2"><label>Name<input name="name" required placeholder="Your name"></label><label>Work email<input name="email" type="email" required placeholder="you@company.com"></label></div>
       <label>Topic<select name="topic"><option>Technology advisory</option><option>Cloud architecture</option><option>Security and identity</option><option>SAP technical advisory / BTP</option><option>Technical review</option><option>Learning products</option></select></label>
       <label>Message<textarea name="msg" placeholder="What are you working on?"></textarea></label>
       <button class="btn accent" type="submit">Send message <span class="arr">→</span></button>
-      <p style="font-size:13px;color:var(--muted);margin:0">This opens your email app with the message ready to send.</p>
+      <p class="fnote">This opens your email app with the message ready to send.</p>
     </form>
   </div>
 </div></section>
