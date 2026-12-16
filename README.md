@@ -1,0 +1,6 @@
+# sharp-answers.com
+
+Company site of Sharp Answers LDA. Static HTML on GitHub Pages (custom domain in `CNAME`, DNS in Cloudflare).
+Preview: `python3 -m http.server 8000`, then open http://localhost:8000/.
+The contact form opens the visitor's email app (no server). Courses live at https://speak.sharp-answers.com.
+Rule: no long dashes (—) in any text; no invented numbers or testimonials.
