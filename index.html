@@ -106,6 +106,27 @@ h2 { font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; l
 
 /* Cutover Pro */
 .cut { background: var(--mist); }
+.board { background: #fff; border: 1px solid #D3DAE6; border-radius: 16px; margin-top: 52px; padding: 22px; }
+.bhead { display: flex; flex-wrap: wrap; gap: 6px 32px; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
+.bhead b { font: 700 21px/1.25 var(--head); }
+.bhead span { color: var(--ink2); font-size: 15px; }
+.track { position: relative; height: 32px; background: repeating-linear-gradient(90deg, #E3E8F0 0 1px, transparent 1px 16.6667%); }
+.track i { position: absolute; border-radius: 4px; height: 16px; top: 13px; }
+.track .plan { height: 6px; top: 3px; background: #B4C1D0; }
+.track .done { background: #30914C; } .track .run { background: #0A6ED1; } .track .fc { background: #A9D0F5; }
+.track .now { top: 0; height: 100%; width: 2px; border-radius: 0; background: #D20A0A; }
+.trow { display: grid; gap: 4px; padding: 9px 0; border-top: 1px solid #E3E8F0; font-size: 15px; font-weight: 600; }
+.trow.axis { border: 0; padding: 0 0 6px; font-size: 13px; font-weight: 400; color: var(--ink2); }
+.axis div { display: grid; grid-template-columns: repeat(6, 1fr); line-height: 1.25; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; font-size: 14px; color: var(--ink2); }
+.key span { display: inline-flex; align-items: center; gap: 8px; }
+.key i { width: 18px; height: 10px; border-radius: 3px; }
+@media (min-width: 760px) { .board { padding: 30px; } .trow { grid-template-columns: 200px 1fr; align-items: center; } .trow.axis div { grid-column: 2; } }
+.can { display: grid; gap: 28px 48px; margin-top: 48px; }
+.can h3 { font-size: 20px; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
+.can p { color: var(--ink2); }
+@media (min-width: 620px) { .can { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 960px) { .can { grid-template-columns: repeat(3, 1fr); } }
 
 /* contact */
 .talk { background: var(--ink); color: #fff; }
@@ -187,9 +208,30 @@ footer img { height: 20px; width: auto; }
 </div></section>
 
 <section id="cutover-pro" class="cut"><div class="wrap">
+  <p class="status">In development</p>
   <h2>Cutover Pro</h2>
-  <p class="lead">For the teams who take IT systems live.</p>
-  <a class="btn" href="#contact" data-topic="Cutover Pro">Ask about Cutover Pro</a>
+  <p class="lead">Plan and run IT cutovers without the giant spreadsheet. For SAP upgrades, system refreshes and migrations.</p>
+  <a class="btn" href="#contact" data-topic="Cutover Pro">Ask for a demo</a>
+  <div class="board" role="img" aria-label="Example cutover timeline with five steps from Saturday 18:00 to Monday 06:00. Two are completed, the system upgrade is running, and go-live is forecast for Sunday 21:00, one hour later than planned.">
+    <div class="bhead"><b>Go-live forecast: Sunday 21:00</b><span>1 hour later than planned</span></div>
+    <div>
+      <div class="trow axis"><div><span>Sat<br>18:00</span><span>Sun<br>00:00</span><span>Sun<br>06:00</span><span>Sun<br>12:00</span><span>Sun<br>18:00</span><span>Mon<br>00:00</span></div></div>
+      <div class="trow">Stop interfaces<div class="track"><i class="plan" style="left:0.00%;width:8.33%"></i><i class="done" style="left:0.00%;width:6.94%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">Final backup<div class="track"><i class="plan" style="left:8.33%;width:11.11%"></i><i class="done" style="left:6.94%;width:11.11%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">System upgrade<div class="track"><i class="plan" style="left:19.44%;width:27.78%"></i><i class="run" style="left:18.06%;width:20.83%"></i><i class="fc" style="left:38.89%;width:11.11%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">Checks and tests<div class="track"><i class="plan" style="left:47.22%;width:19.44%"></i><i class="fc" style="left:50.00%;width:19.44%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">Reopen to users<div class="track"><i class="plan" style="left:66.67%;width:5.56%"></i><i class="fc" style="left:69.44%;width:5.56%"></i><i class="now" style="left:38.89%"></i></div></div>
+    </div>
+    <div class="key"><span><i style="background:#B4C1D0;height:6px"></i>Planned</span><span><i style="background:#30914C"></i>Completed</span><span><i style="background:#0A6ED1"></i>Running</span><span><i style="background:#A9D0F5"></i>Forecast</span><span><i style="background:#D20A0A;width:2px;height:16px"></i>Now</span><span>Illustration with example data</span></div>
+  </div>
+  <div class="can">
+    <div><h3>Start from your workbook</h3><p>Import the cutover Excel you already have. The app calculates every start time from durations and dependencies.</p></div>
+    <div><h3>See the real finish time</h3><p>When a step ends early or late, the forecast moves with it. The critical path to go-live is calculated for you.</p></div>
+    <div><h3>Know your downtime</h3><p>Business and technical downtime on an hourly timeline, with the shift plan below it and a flag when someone is needed but not available.</p></div>
+    <div><h3>Run the call from Teams</h3><p>A card appears in the bridge-call chat when a step is ready. The person responsible presses Start, Done, Failed or Blocked.</p></div>
+    <div><h3>Keep issues with the plan</h3><p>Link an issue to the step it affects. A blocking issue holds that step until it is resolved.</p></div>
+    <div><h3>Plan the months before</h3><p>Phases, milestones and go or no-go gates, with templates for refreshes, upgrades and migrations.</p></div>
+  </div>
 </div></section>
 
 <section id="contact" class="talk"><div class="wrap duo">
@@ -213,7 +255,7 @@ footer img { height: 20px; width: auto; }
 
 <footer><div class="wrap"><div>
   <img src="img/logo-white.png" alt="Sharp Answers" width="600" height="84">
-  <span>© 2026 Sharp Answers · Europe</span>
+  <span>© 2026 Sharp Answers · Europe. SAP and Microsoft Teams are trademarks of their respective owners.</span>
 </div></div></footer>
 
 <script>
