@@ -20,8 +20,9 @@
 @font-face { font-family: "Red Hat Display"; src: url(fonts/red-hat-display.woff2) format("woff2"); font-weight: 500 800; font-display: swap; }
 @font-face { font-family: "Red Hat Text"; src: url(fonts/red-hat-text.woff2) format("woff2"); font-weight: 400 600; font-display: swap; }
 :root {
-  --ink: #0B1020; --ink2: #434A5E; --line: #DDE2EB; --paper: #FFFFFF; --mist: #EDF1F7;
-  --blue: #2450F0; --blue-soft: #DCE5FF; --green: #0B3F37; --green2: #14594E; --sand: #FFD79A;
+  --ink: #24324A; --ink2: #56647B; --line: #E2E9F2; --paper: #FFFFFF;
+  --blue: #3D6CCB; --sky: #EFF5FC; --sage: #F0F7F3; --lilac: #F5F3FB;
+  --sky2: #D6E6FA; --sage2: #D3EBDF; --lilac2: #E2DCF5;
   --head: "Red Hat Display", system-ui, sans-serif; --body: "Red Hat Text", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -34,13 +35,11 @@ h1, h2, h3 { font-family: var(--head); text-wrap: balance; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 section { padding: 88px 0; }
-h2 { font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; letter-spacing: -.03em; }
-.lead { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; max-width: 32em; margin-top: 20px; text-wrap: pretty; }
+h2 { font-size: clamp(36px, 4.8vw, 60px); font-weight: 700; line-height: 1.02; letter-spacing: -.03em; }
+.lead { color: var(--ink2); font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; max-width: 32em; margin-top: 20px; text-wrap: pretty; }
 .status { font-weight: 600; font-size: 15px; margin-bottom: 14px; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: 10px; background: var(--ink); color: #fff; font: 600 16px var(--body); text-decoration: none; cursor: pointer; transition: background .15s ease; }
-.btn:hover { background: #2A3148; }
-.btn.blue { background: var(--blue); } .btn.blue:hover { background: #1B3FC4; }
-.btn.sand { background: var(--sand); color: var(--ink); } .btn.sand:hover { background: #FFE5BD; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: 10px; background: var(--blue); color: #fff; font: 600 16px var(--body); text-decoration: none; cursor: pointer; transition: background .15s ease; }
+.btn:hover { background: #335DB2; }
 
 /* top bar */
 .top { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--line); }
@@ -52,12 +51,11 @@ h2 { font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; l
 @media (max-width: 819px) { .top nav a.p { display: none; } }
 
 /* hero: the products as entries in someone's week */
-.hero { background: var(--blue); color: #fff; padding: 72px 0 0; overflow: hidden; }
+.hero { background: var(--sky); padding: 72px 0 0; overflow: hidden; }
 .hero .wrap { display: grid; gap: 52px; }
-.hero h1 { font-size: clamp(50px, 7.6vw, 100px); font-weight: 800; line-height: .96; letter-spacing: -.04em; }
+.hero h1 { font-size: clamp(48px, 7vw, 92px); font-weight: 700; line-height: .96; letter-spacing: -.04em; }
 .hero .lead { max-width: 25em; margin-top: 26px; }
-.hero :focus-visible { outline-color: var(--sand); }
-.week { background: #fff; color: var(--ink); border-radius: 16px 16px 0 0; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.week { background: #fff; border-radius: 16px 16px 0 0; display: grid; grid-template-columns: 1fr 1fr 1fr; }
 .day { border-left: 1px solid var(--line); padding: 0 6px; min-width: 0; }
 .day:first-child { border-left: 0; }
 .dn { font: 700 15px var(--head); padding: 16px 4px 12px; }
@@ -66,9 +64,9 @@ h2 { font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; l
 .ev:hover { transform: translateY(-3px); }
 .ev b { font: 700 clamp(15px, 1.5vw, 18px)/1.15 var(--head); margin-bottom: 5px; }
 .ev span { margin-top: auto; font-weight: 600; }
-.ev.l { top: 51px; height: 149px; background: var(--blue-soft); }
-.ev.t { top: 151px; height: 149px; background: var(--green); color: #fff; }
-.ev.c { top: 201px; bottom: 0; border-radius: 10px 10px 0 0; background: var(--ink); color: #fff; }
+.ev.l { top: 51px; height: 149px; background: var(--sky2); }
+.ev.t { top: 151px; height: 149px; background: var(--sage2); }
+.ev.c { top: 201px; bottom: 0; border-radius: 10px 10px 0 0; background: var(--lilac2); }
 @media (min-width: 960px) {
   .hero { padding-top: 88px; }
   .hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; }
@@ -94,27 +92,25 @@ h2 { font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; l
 }
 
 /* Speak Like a Traveler */
-.trav { background: var(--green); color: #fff; }
-.trav :focus-visible { outline-color: var(--sand); }
-.trav .status { color: var(--sand); }
+.trav { background: var(--sage); }
 .says { list-style: none; padding: 0; margin-top: 56px; }
-.says li { display: grid; gap: 2px; padding: 18px 0; border-top: 1px solid #2D6A60; }
-.says span { color: #BFD8D2; font-size: 16px; }
-.says q { font: 700 clamp(22px, 2.9vw, 36px)/1.2 var(--head); letter-spacing: -.02em; quotes: none; }
+.says li { display: grid; gap: 2px; padding: 18px 0; border-top: 1px solid #D5E6DD; }
+.says span { color: var(--ink2); font-size: 16px; }
+.says q { font: 600 clamp(21px, 2.5vw, 31px)/1.2 var(--head); letter-spacing: -.02em; quotes: none; }
 @media (min-width: 760px) { .says li { grid-template-columns: 240px 1fr; gap: 24px; align-items: baseline; } }
-.trav .fine { font-size: 15px; color: #BFD8D2; margin-top: 14px; }
+.trav .fine { font-size: 15px; color: var(--ink2); margin-top: 14px; }
 
 /* Cutover Pro */
-.cut { background: var(--mist); }
-.board { background: #fff; border: 1px solid #D3DAE6; border-radius: 16px; margin-top: 52px; padding: 22px; }
+.cut { background: var(--lilac); }
+.board { background: #fff; border: 1px solid #E5E1F1; border-radius: 16px; margin-top: 52px; padding: 22px; }
 .bhead { display: flex; flex-wrap: wrap; gap: 6px 32px; justify-content: space-between; align-items: baseline; margin-bottom: 22px; }
 .bhead b { font: 700 21px/1.25 var(--head); }
 .bhead span { color: var(--ink2); font-size: 15px; }
 .track { position: relative; height: 32px; background: repeating-linear-gradient(90deg, #E3E8F0 0 1px, transparent 1px 16.6667%); }
 .track i { position: absolute; border-radius: 4px; height: 16px; top: 13px; }
-.track .plan { height: 6px; top: 3px; background: #B4C1D0; }
-.track .done { background: #30914C; } .track .run { background: #0A6ED1; } .track .fc { background: #A9D0F5; }
-.track .now { top: 0; height: 100%; width: 2px; border-radius: 0; background: #D20A0A; }
+.track .plan { height: 6px; top: 3px; background: #C9D3DF; }
+.track .done { background: #8CCBA5; } .track .run { background: #6F9DE6; } .track .fc { background: #CFE0F8; }
+.track .now { top: 0; height: 100%; width: 2px; border-radius: 0; background: #DE7C7C; }
 .trow { display: grid; gap: 4px; padding: 9px 0; border-top: 1px solid #E3E8F0; font-size: 15px; font-weight: 600; }
 .trow.axis { border: 0; padding: 0 0 6px; font-size: 13px; font-weight: 400; color: var(--ink2); }
 .axis div { display: grid; grid-template-columns: repeat(6, 1fr); line-height: 1.25; }
@@ -129,22 +125,21 @@ h2 { font-size: clamp(38px, 5.4vw, 68px); font-weight: 800; line-height: 1.02; l
 @media (min-width: 960px) { .can { grid-template-columns: repeat(3, 1fr); } }
 
 /* contact */
-.talk { background: var(--ink); color: #fff; }
+.talk { background: var(--paper); }
 .talk .duo { align-items: start; }
 .talk .mail { margin-top: 28px; }
 .talk .mail p + p { margin-top: 14px; }
-.talk .mail span { display: block; color: #AEB6CB; font-size: 15px; }
-.talk :focus-visible { outline-color: var(--sand); }
+.talk .mail span { display: block; color: var(--ink2); font-size: 15px; }
 form { display: grid; gap: 18px; }
 label { display: grid; gap: 7px; font-size: 15px; font-weight: 600; min-width: 0; }
-input, select, textarea { font: 400 16px var(--body); width: 100%; min-height: 50px; padding: 12px 14px; border-radius: 10px; border: 1px solid #7E88A3; background: #fff; color: var(--ink); }
+input, select, textarea { font: 400 16px var(--body); width: 100%; min-height: 50px; padding: 12px 14px; border-radius: 10px; border: 1px solid #8A97AC; background: #fff; color: var(--ink); }
 textarea { min-height: 130px; resize: vertical; }
-.fnote { font-size: 15px; color: #AEB6CB; }
+.fnote { font-size: 15px; color: var(--ink2); }
 @media (min-width: 620px) { .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } form .btn { justify-self: start; } }
 .two { display: grid; gap: 18px; }
 
-footer { background: var(--ink); color: #AEB6CB; font-size: 15px; padding: 0 0 40px; }
-footer .wrap > div { border-top: 1px solid #2A3148; padding-top: 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
+footer { background: var(--paper); color: var(--ink2); font-size: 15px; padding: 0 0 40px; }
+footer .wrap > div { border-top: 1px solid var(--line); padding-top: 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
 footer img { height: 20px; width: auto; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 </style>
@@ -181,7 +176,7 @@ footer img { height: 20px; width: auto; }
       <div><dt>Interface</dt><dd>English or Portuguese</dd></div>
       <div><dt>Privacy</dt><dd>Your voice is analysed on your own phone</dd></div>
     </dl>
-    <a class="btn blue" href="https://speak.sharp-answers.com/leader/en/">Start the 3 free days</a>
+    <a class="btn" href="https://speak.sharp-answers.com/leader/en/">Start the 3 free days</a>
   </div>
   <div class="phones" tabindex="0" role="group" aria-label="Screens from the app">
     <figure><img src="img/speak-first-sentence.jpg" width="780" height="1220" alt="App screen with the sentence “Thanks for waiting. Here's where we are.” and a Say it button"><figcaption>Say your first sentence in ten seconds.</figcaption></figure>
@@ -194,7 +189,7 @@ footer img { height: 20px; width: auto; }
   <p class="status">Coming soon</p>
   <h2>Speak Like a Traveler</h2>
   <p class="lead">The sentences a trip asks of you, practised out loud before you board. Same method as Speak Like a Leader.</p>
-  <a class="btn sand" href="https://speak.sharp-answers.com/traveler/">Join the waiting list</a>
+  <a class="btn" href="https://speak.sharp-answers.com/traveler/">Join the waiting list</a>
   <p class="fine">The waiting list page is in Portuguese.</p>
   <ul class="says">
     <li><span>Airport and immigration</span><q>I'm here on vacation for ten days.</q></li>
@@ -222,7 +217,7 @@ footer img { height: 20px; width: auto; }
       <div class="trow">Checks and tests<div class="track"><i class="plan" style="left:47.22%;width:19.44%"></i><i class="fc" style="left:50.00%;width:19.44%"></i><i class="now" style="left:38.89%"></i></div></div>
       <div class="trow">Reopen to users<div class="track"><i class="plan" style="left:66.67%;width:5.56%"></i><i class="fc" style="left:69.44%;width:5.56%"></i><i class="now" style="left:38.89%"></i></div></div>
     </div>
-    <div class="key"><span><i style="background:#B4C1D0;height:6px"></i>Planned</span><span><i style="background:#30914C"></i>Completed</span><span><i style="background:#0A6ED1"></i>Running</span><span><i style="background:#A9D0F5"></i>Forecast</span><span><i style="background:#D20A0A;width:2px;height:16px"></i>Now</span><span>Illustration with example data</span></div>
+    <div class="key"><span><i style="background:#C9D3DF;height:6px"></i>Planned</span><span><i style="background:#8CCBA5"></i>Completed</span><span><i style="background:#6F9DE6"></i>Running</span><span><i style="background:#CFE0F8"></i>Forecast</span><span><i style="background:#DE7C7C;width:2px;height:16px"></i>Now</span><span>Illustration with example data</span></div>
   </div>
   <div class="can">
     <div><h3>Start from your workbook</h3><p>Import the cutover Excel you already have. The app calculates every start time from durations and dependencies.</p></div>
@@ -247,14 +242,14 @@ footer img { height: 20px; width: auto; }
     <div class="two"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
     <label>Product<select name="topic"><option>Speak Like a Leader</option><option>Speak Like a Traveler</option><option>Cutover Pro</option><option>Something else</option></select></label>
     <label>Message<textarea name="msg" required></textarea></label>
-    <button class="btn blue" type="submit">Write the email</button>
+    <button class="btn" type="submit">Write the email</button>
     <p class="fnote">This opens your email app with the message ready to send.</p>
   </form>
 </div></section>
 </main>
 
 <footer><div class="wrap"><div>
-  <img src="img/logo-white.png" alt="Sharp Answers" width="600" height="84">
+  <img src="img/logo-dark.png" alt="Sharp Answers" width="600" height="84">
   <span>© 2026 Sharp Answers · Europe. SAP and Microsoft Teams are trademarks of their respective owners.</span>
 </div></div></footer>
 
