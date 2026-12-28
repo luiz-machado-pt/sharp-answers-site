@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sharp Answers · Technology professional services</title>
-<meta name="description" content="Sharp Answers is a Lisbon-based technology professional services company: technology advisory, cloud architecture, security and technical reviews, SAP technical advisory, and learning products.">
+<title>Sharp Answers · Digital products for the moments that count</title>
+<meta name="description" content="Sharp Answers makes digital products that get you ready before it counts: Speak Like a Leader, Speak Like a Traveler and Cutover Pro.">
 <link rel="canonical" href="https://sharp-answers.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sharp Answers">
+<meta property="og:title" content="Sharp Answers: be ready before it counts">
+<meta property="og:description" content="Digital products for the meeting, the trip and the go-live: Speak Like a Leader, Speak Like a Traveler and Cutover Pro.">
+<meta property="og:url" content="https://sharp-answers.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +31,7 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 h1, h2, h3 { font-family: var(--head); margin: 0; letter-spacing: -.025em; font-weight: 600; }
-section { padding: 104px 0; border-top: 1px solid var(--line); }
+section { scroll-margin-top: 72px; padding: 104px 0; border-top: 1px solid var(--line); }
 .label { display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--muted); font-weight: 500; letter-spacing: .02em; }
 .label b { font-family: var(--head); font-weight: 600; color: var(--accent); }
 .label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
@@ -58,17 +63,16 @@ section { padding: 104px 0; border-top: 1px solid var(--line); }
 .hero h1 span { color: var(--muted); }
 .hero .lead { font-size: 19px; max-width: 34em; }
 .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-.areas { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: 88px; border-top: 1px solid var(--line); }
-.area { padding: 26px 22px 26px 0; border-bottom: 1px solid var(--line); }
-.area:nth-child(odd) { border-right: 1px solid var(--line); }
-.area:nth-child(even) { padding-left: 22px; }
+.areas { display: grid; margin-top: 88px; border-top: 1px solid var(--line); }
+.area { padding: 26px 22px 26px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.area:hover b { text-decoration: underline; text-underline-offset: 4px; }
 .area small { display: block; font-size: 12.5px; color: var(--muted); font-family: var(--head); }
 .area b { display: block; font-family: var(--head); font-weight: 600; font-size: 17px; margin-top: 10px; letter-spacing: -.01em; }
-@media (min-width: 860px) { .areas { grid-template-columns: repeat(4, 1fr); } .area { border-right: 1px solid var(--line); padding-left: 22px; } .area:first-child { padding-left: 0; } .area:last-child { border-right: 0; } }
+@media (min-width: 860px) { .areas { grid-template-columns: repeat(3, 1fr); } .area { border-right: 1px solid var(--line); padding-left: 22px; } .area:first-child { padding-left: 0; } .area:last-child { border-right: 0; } }
 
-/* services: hairline grid */
+/* hairline grid */
 .svgrid { display: grid; margin-top: 56px; border-top: 1px solid var(--line); }
-.sv { padding: 34px 0; border-bottom: 1px solid var(--line); display: grid; gap: 14px; }
+.sv { align-content: start; padding: 34px 0; border-bottom: 1px solid var(--line); display: grid; gap: 14px; }
 .sv .ico { width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--line2); display: grid; place-items: center; color: var(--ink); }
 .sv .ico svg { width: 19px; height: 19px; }
 .sv h3 { font-size: 21px; }
@@ -79,7 +83,7 @@ section { padding: 104px 0; border-top: 1px solid var(--line); }
   .sv:nth-child(even) { padding-left: 40px; padding-right: 0; border-left: 1px solid var(--line); }
 }
 
-/* SAP advisory */
+/* two columns with a numbered list */
 .split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; margin-top: 56px; }
 .split > * { min-width: 0; }
 @media (min-width: 900px) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; } }
@@ -88,59 +92,9 @@ section { padding: 104px 0; border-top: 1px solid var(--line); }
 .cap .n { font-family: var(--head); font-size: 13px; color: var(--muted); padding-top: 3px; }
 .cap b { font-family: var(--head); font-weight: 600; font-size: 17.5px; letter-spacing: -.01em; }
 .cap p { grid-column: 2; margin: 0; color: var(--ink2); font-size: 15px; line-height: 1.6; }
-.cap.hl b::after { content: "Focus"; margin-left: 10px; font-family: var(--body); font-size: 11.5px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 999px; vertical-align: 2px; }
-.btpbox { border: 1px solid var(--line2); border-radius: 20px; padding: 28px; background: #fff; }
-.btpbox h3 { font-size: 19px; }
-.btpbox p { color: var(--ink2); font-size: 15px; line-height: 1.6; margin: 10px 0 0; }
-/* a light, line-drawn BTP architecture sketch */
-.diagram { margin-top: 22px; border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: var(--wash); display: grid; gap: 10px; font-size: 12.5px; }
-.drow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.dbox { border: 1px solid var(--line2); background: #fff; border-radius: 10px; padding: 10px 11px; line-height: 1.35; }
-.dbox b { display: block; font-family: var(--head); font-weight: 600; font-size: 12.5px; }
-.dbox span { color: var(--muted); font-size: 11.5px; }
-.dbox.acc { border-color: #C9D5FF; background: var(--accent-soft); }
-.dline { text-align: center; color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
-.dline::before, .dline::after { content: ""; flex: 1; height: 1px; background: var(--line2); }
-.certs { margin-top: 64px; display: flex; flex-wrap: wrap; gap: 8px; }
-.certs span { font-size: 13.5px; padding: 8px 13px; border: 1px solid var(--line2); border-radius: 999px; color: var(--ink2); background: #fff; }
-.certs .t { border: 0; padding-left: 0; color: var(--muted); }
-
-/* work */
-.work { margin-top: 56px; border-top: 1px solid var(--line); }
-.job { display: grid; gap: 8px; padding: 28px 0; border-bottom: 1px solid var(--line); }
-.job .role { font-size: 13px; color: var(--muted); }
-.job h3 { font-size: 20px; }
-.job p { margin: 0; color: var(--ink2); line-height: 1.6; font-size: 15.5px; max-width: 44em; }
-.job .res { font-family: var(--head); font-weight: 600; font-size: 34px; letter-spacing: -.03em; color: var(--ink); }
-.job .res.tag { font-family: var(--body); font-size: 13px; font-weight: 500; letter-spacing: 0; color: var(--ink2); border: 1px solid var(--line2); border-radius: 999px; padding: 5px 12px; white-space: nowrap; }
-.job .res span { font-family: var(--body); font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-left: 6px; }
-@media (min-width: 860px) { .job { grid-template-columns: 220px minmax(0, 1fr) 190px; gap: 40px; align-items: baseline; } .job .res { justify-self: end; } }
-
-/* learning products */
-.prods { display: grid; gap: 20px; margin-top: 56px; }
-.prod { border: 1px solid var(--line2); border-radius: 24px; overflow: hidden; background: #fff; display: flex; flex-direction: column; transition: border-color .2s ease, transform .2s ease; }
-.prod:hover { border-color: #C9CDD8; transform: translateY(-2px); }
-.prod .shot { height: 240px; background: var(--wash); border-bottom: 1px solid var(--line); display: flex; justify-content: center; align-items: flex-end; overflow: hidden; }
-.prod .shot img { width: 210px; border-radius: 24px 24px 0 0; border: 1px solid var(--line2); border-bottom: 0; object-fit: cover; object-position: top; height: 210px; padding-top: 18px; background: #fff; }
-.prod .shot .plane { align-self: center; width: 64px; height: 64px; color: var(--ink); opacity: .85; }
-.prod .body { padding: 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-.prod .st { font-size: 12.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; color: var(--ink2); }
-.prod .st i { width: 7px; height: 7px; border-radius: 50%; }
-.prod h3 { font-size: 24px; }
-.prod p { margin: 0; color: var(--ink2); line-height: 1.6; font-size: 15.5px; }
-.prod .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.prod .tags span { font-size: 12.5px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); }
-.prod .go { margin-top: auto; padding-top: 14px; }
-.prod.next { border-style: dashed; justify-content: center; }
-@media (min-width: 900px) { .prods { grid-template-columns: 1fr 1fr 1fr; } }
-
-/* testimonials */
-.quotes { display: grid; margin-top: 56px; border-top: 1px solid var(--line); }
-.q { padding: 34px 0; border-bottom: 1px solid var(--line); }
-.q p { margin: 0; font-family: var(--head); font-size: 20px; line-height: 1.45; letter-spacing: -.01em; color: var(--ink); max-width: 36em; }
-.q .who { margin-top: 16px; font-size: 14px; color: var(--muted); }
-@media (min-width: 860px) { .quotes { grid-template-columns: 1fr 1fr; } .q:nth-child(odd) { padding-right: 40px; border-right: 1px solid var(--line); } .q:nth-child(even) { padding-left: 40px; } }
-
+.pbox { border: 1px solid var(--line2); border-radius: 20px; padding: 28px; background: #fff; }
+.pbox h3 { font-size: 19px; }
+.pbox p { color: var(--ink2); font-size: 15px; line-height: 1.6; margin: 10px 0 0; }
 /* contact */
 .cgrid { display: grid; gap: 40px; margin-top: 56px; }
 @media (min-width: 900px) { .cgrid { grid-template-columns: .8fr 1.2fr; gap: 64px; } }
@@ -197,28 +151,47 @@ footer a { text-decoration: none; color: var(--ink2); }
 .sv:nth-child(3) .ico { background: #F3EFFF; color: #6B4DF5; }
 .sv:nth-child(4) .ico { background: #FFF5E8; color: #B4690E; }
 .cap .n { color: var(--accent); font-weight: 600; }
-.btpbox { box-shadow: 0 1px 2px rgba(11,16,32,.04), 0 24px 50px -34px rgba(47, 91, 255, .55); border-color: #DCE3FF; }
-.dbox.acc { border-color: #B8C8FF; background: linear-gradient(135deg, #EEF2FF, #F3EEFF); }
-.certs span { border-color: #DCE3FF; background: #F7F9FF; color: #2A3A80; }
-.job .res { color: var(--accent); }
-.job .res.tag { color: #2A3A80; border-color: #DCE3FF; background: #F7F9FF; }
-.q p::before { content: ""; display: block; width: 32px; height: 3px; border-radius: 2px; background: var(--accent); margin-bottom: 18px; }
-/* dark learning section */
+.pbox { box-shadow: 0 1px 2px rgba(11,16,32,.04), 0 24px 50px -34px rgba(47, 91, 255, .55); border-color: #DCE3FF; }
+/* dark section */
 section.dark { background: radial-gradient(800px 460px at 100% 0%, rgba(122, 92, 255, .28), transparent 60%), radial-gradient(700px 420px at 0% 100%, rgba(20, 184, 166, .16), transparent 60%), var(--night); color: #fff; border-top-color: transparent; }
 section.dark .label { color: rgba(255,255,255,.6); } section.dark .label b { color: #A9B9FF; } section.dark .label::after { background: var(--wl); }
 section.dark .lead { color: rgba(255,255,255,.72); }
-section.dark .prod { background: rgba(255,255,255,.04); border-color: var(--wl2); }
-section.dark .prod:hover { border-color: rgba(255,255,255,.35); }
-section.dark .prod .shot { background: linear-gradient(135deg, rgba(47, 91, 255, .55), rgba(122, 92, 255, .45)); border-bottom-color: var(--wl); }
-section.dark .prod:nth-child(2) .shot { background: radial-gradient(300px 160px at 80% 0%, rgba(255, 181, 71, .45), transparent 70%), linear-gradient(135deg, rgba(11, 58, 51, .9), rgba(20, 184, 166, .7)); }
-section.dark .prod .shot img { border-color: rgba(255,255,255,.25); }
-section.dark .prod .shot .plane { color: #fff; opacity: .95; }
-section.dark .prod p { color: rgba(255,255,255,.7); }
-section.dark .prod .st { color: rgba(255,255,255,.85); }
-section.dark .prod .tags span { border-color: var(--wl2); color: rgba(255,255,255,.75); }
-section.dark .prod.next { border-color: var(--wl2); }
 footer { background: var(--night); border-top: 0; color: rgba(255,255,255,.5); }
 footer a { color: rgba(255,255,255,.75); }
+
+/* product sections */
+.status { display: inline-flex; align-items: center; gap: 9px; margin-top: 28px; font-size: 13.5px; font-weight: 600; color: var(--ink2); }
+.status i { width: 8px; height: 8px; border-radius: 50%; }
+.status + .h2 { margin-top: 12px; }
+section.dark .status { color: rgba(255,255,255,.85); }
+.go { margin-top: 32px; }
+.fine { font-size: 13.5px; color: var(--muted); margin: 14px 0 0; }
+section.dark .fine { color: rgba(255,255,255,.65); }
+.phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px; }
+.phones figure { margin: 0; border: 1px solid #DCE3FF; border-radius: 24px; background: linear-gradient(135deg, #EEF2FF, #F3EEFF); padding: 26px 26px 22px; }
+.phones img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line2); }
+.phones figcaption { margin-top: 18px; font-size: 15px; line-height: 1.5; color: var(--ink2); }
+@media (max-width: 760px) { .phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-left: -24px; margin-right: -24px; padding: 0 24px 8px; scroll-padding: 24px; } .phones figure { flex: 0 0 76%; scroll-snap-align: start; } }
+.says { list-style: none; padding: 0; margin: 56px 0 0; border-top: 1px solid var(--wl); }
+.says li { display: grid; gap: 4px; padding: 20px 0; border-bottom: 1px solid var(--wl); }
+.says span { font-size: 14.5px; color: #A9B9FF; }
+.says q { quotes: none; font-family: var(--head); font-weight: 600; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.25; letter-spacing: -.02em; }
+@media (min-width: 760px) { .says li { grid-template-columns: 240px 1fr; gap: 24px; align-items: baseline; } }
+/* Cutover Pro example timeline */
+.split { align-items: start; }
+.pbox .late { margin-top: 4px; }
+.tl { margin-top: 22px; }
+.trow { display: grid; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; font-weight: 500; }
+.trow.axis { border: 0; padding-top: 0; font-size: 11.5px; font-weight: 400; color: var(--muted); }
+.axis div { display: grid; grid-template-columns: repeat(6, 1fr); line-height: 1.3; }
+.track { position: relative; height: 30px; background: repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 16.6667%); }
+.track i { position: absolute; top: 12px; height: 15px; border-radius: 4px; }
+.track .plan { top: 3px; height: 5px; }
+.plan { background: #C6CBD8; } .done { background: #0F8A6E; } .run { background: var(--accent); } .fc { background: #C3D0FF; }
+.track .now { top: 0; width: 2px; height: 100%; border-radius: 0; } .now { background: #D64545; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 14px; font-size: 12.5px; color: var(--ink2); }
+.key span { display: inline-flex; align-items: center; gap: 7px; }
+.key i { width: 16px; height: 9px; border-radius: 3px; } .key .plan { height: 5px; } .key .now { width: 2px; height: 14px; }
 
 .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
 .rv.in { opacity: 1; transform: none; }
@@ -229,119 +202,109 @@ footer a { color: rgba(255,255,255,.75); }
 
 <header class="top"><div class="wrap">
   <a class="logo" href="#"><img src="img/logo-white.png" alt="Sharp Answers"></a>
-  <nav><a href="#services">Services</a><a href="#sap">SAP Advisory</a><a href="#work">Work</a><a href="#learning">Learning</a></nav>
+  <nav><a href="#leader">Speak Like a Leader</a><a href="#traveler">Speak Like a Traveler</a><a href="#cutover-pro">Cutover Pro</a></nav>
   <a class="btn accent" href="#contact">Get in touch</a>
 </div></header>
 
 <!-- HERO -->
 <section class="hero"><div class="wrap">
-  <span class="kicker"><i></i>Technology professional services</span>
-  <h1>Sharp answers for <span>complex technology.</span></h1>
-  <p class="lead">We help companies design, secure and run their technology platforms with clarity: from cloud architecture to the review of a running landscape. And we build learning products for the people who run them.</p>
-  <div class="ctas"><a class="btn accent" href="#contact">Start a conversation <span class="arr">→</span></a><a class="btn outline" href="#services">What we do</a></div>
+  <span class="kicker"><i></i>Digital products</span>
+  <h1>Be ready <span>before it counts.</span></h1>
+  <p class="lead">Sharp Answers makes digital products for the moments you get once: the meeting, the trip, the <span style="white-space:nowrap">go-live</span>.</p>
+  <div class="ctas"><a class="btn accent" href="https://speak.sharp-answers.com/leader/en/">Try Speak Like a Leader free <span class="arr">→</span></a><a class="btn outline" href="#cutover-pro">See Cutover Pro</a></div>
   <div class="areas">
-    <div class="area"><small>01</small><b>Technology advisory</b><span>Decisions, roadmaps, trade-offs</span></div>
-    <div class="area"><small>02</small><b>Cloud architecture</b><span>Secure, available, cost-aware</span></div>
-    <div class="area"><small>03</small><b>SAP technical advisory</b><span>S/4HANA, BTP, SAP on AWS</span></div>
-    <div class="area"><small>04</small><b>Learning products</b><span>The “Speak Like a…” series</span></div>
+    <a class="area" href="#leader"><small>Available now</small><b>Speak Like a Leader</b><span>English for meetings, presentations and calls</span></a>
+    <a class="area" href="#traveler"><small>Coming soon</small><b>Speak Like a Traveler</b><span>English for the airport, the hotel and the unexpected</span></a>
+    <a class="area" href="#cutover-pro"><small>In development</small><b>Cutover Pro</b><span>Plan and run IT cutovers</span></a>
   </div>
 </div></section>
 
-<!-- SERVICES (generic) -->
-<section id="services"><div class="wrap">
-  <div class="label"><b>01</b>Services</div>
-  <h2 class="h2">Professional services for critical technology platforms.</h2>
-  <p class="lead">Senior, hands-on expertise for the moments that matter: a new architecture, a migration, a security gap or a platform that costs more than it should.</p>
+<!-- SPEAK LIKE A LEADER -->
+<section id="leader"><div class="wrap">
+  <div class="label"><b>01</b>Speak Like a Leader</div>
+  <span class="status"><i style="background:#1F9D5B"></i>Available now</span>
+  <h2 class="h2">Speak English at work without freezing.</h2>
+  <p class="lead">For people who understand English but go quiet when it is time to speak. A short daily course you practise out loud on your phone.</p>
+  <div class="go"><a class="btn accent" href="https://speak.sharp-answers.com/leader/en/">Start the 3 free days <span class="arr">→</span></a></div>
+  <div class="phones" tabindex="0" role="group" aria-label="Screens from the app">
+    <figure><img src="img/speak-first-sentence.jpg" width="780" height="1220" alt="App screen with the sentence “Thanks for waiting. Here's where we are.” and a Say it button"><figcaption>Say your first sentence in ten seconds.</figcaption></figure>
+    <figure><img src="img/speak-app.jpg" width="780" height="1220" alt="App home screen showing day 3 of the course"><figcaption>One short session a day, with a clear next step.</figcaption></figure>
+    <figure><img src="img/speak-feedback.jpg" width="780" height="1220" alt="App screen with three tries at a sentence, scored 67, 83 and 100 percent"><figcaption>See what was heard, then try again.</figcaption></figure>
+  </div>
   <div class="svgrid">
-    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></div><h3>Technology advisory</h3><p>An independent, senior view on your technology decisions: target architecture, roadmaps, vendor options and the trade-offs behind them.</p></div>
-    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12.5 3.5 3.5 0 0 0 6 19z"/></svg></div><h3>Cloud architecture</h3><p>Secure, highly available and cost-aware platforms on AWS, designed with the Well-Architected Framework and a multi-account foundation.</p></div>
-    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Security and identity</h3><p>Single sign-on, identity federation and secure exposure of applications to the internet, across hybrid on-premise and cloud landscapes.</p></div>
-    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div><h3>Technical reviews and optimisation</h3><p>Health checks against best practices that look beyond automatic reports, with a clear, prioritised plan to cut cost and risk.</p></div>
+    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>15 minutes a day</h3><p>A 24-day course, from clear pronunciation to leading the meeting. Listen, record yourself, and see which words came across.</p></div>
+    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 20V7M12 7s-1-4-4-4-3 4 0 4zM12 7s1-4 4-4 3 4 0 4z"/></svg></div><h3>Three days free</h3><p>Days 1 to 3 are free, no card needed. If you want to continue, you pay once.</p></div>
+    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h3>On the phone you have</h3><p>iPhone and Android, in the browser, with nothing to install. The interface is in English or Portuguese.</p></div>
+    <div class="sv rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Private practice</h3><p>Your voice is analysed on your own phone. No teacher and no audience, so a mistake is just practice.</p></div>
   </div>
 </div></section>
 
-<!-- SAP TECHNICAL ADVISORY (incl. BTP) -->
-<section id="sap" style="background:var(--wash)"><div class="wrap">
-  <div class="label"><b>02</b>SAP Technical Advisory</div>
-  <h2 class="h2">Your technical advisor for SAP, from S/4HANA to BTP.</h2>
-  <p class="lead">12+ years in the SAP ecosystem as technical architect and trusted advisor: we design the landscape, guide the partners and keep the systems healthy while the cost goes down.</p>
+<!-- SPEAK LIKE A TRAVELER -->
+<section id="traveler" class="dark"><div class="wrap">
+  <div class="label"><b>02</b>Speak Like a Traveler</div>
+  <span class="status"><i style="background:#E8A13A"></i>Coming soon</span>
+  <h2 class="h2">The sentences a trip asks of you.</h2>
+  <p class="lead">English for travel, practised out loud before you board. Same method as Speak Like a Leader.</p>
+  <div class="go"><a class="btn light" href="https://speak.sharp-answers.com/traveler/">Join the waiting list <span class="arr">→</span></a></div>
+  <p class="fine">The waiting list page is in Portuguese.</p>
+  <ul class="says">
+    <li><span>Airport and immigration</span><q>I'm here on vacation for ten days.</q></li>
+    <li><span>Hotel</span><q>Could I get a late checkout?</q></li>
+    <li><span>Restaurants and cafés</span><q>Could we get the check, please?</q></li>
+    <li><span>Transport and directions</span><q>How do I get to the station?</q></li>
+    <li><span>Shopping and payments</span><q>Do you have this in a medium?</q></li>
+    <li><span>When things go wrong</span><q>My bag didn't arrive. What should I do?</q></li>
+  </ul>
+  <p class="fine">Planned topics. The final content may change before launch.</p>
+</div></section>
+
+<!-- CUTOVER PRO -->
+<section id="cutover-pro" style="background:var(--wash)"><div class="wrap">
+  <div class="label"><b>03</b>Cutover Pro</div>
+  <span class="status"><i style="background:var(--accent)"></i>In development</span>
+  <h2 class="h2">Run the go-live without the giant spreadsheet.</h2>
+  <p class="lead">Cutover Pro plans and runs IT cutovers: SAP upgrades, system refreshes and migrations.</p>
+  <div class="go"><a class="btn accent" href="#contact" data-topic="Cutover Pro">Ask for a demo <span class="arr">→</span></a></div>
   <div class="split">
     <div class="capa">
-      <div class="cap rv hl"><span class="n">01</span><b>SAP BTP architecture</b><p>Global account and subaccount design, identity with SAP Cloud Identity Services, connectivity to on-premise systems and secure integration patterns.</p></div>
-      <div class="cap rv"><span class="n">02</span><b>SAP technical architecture</b><p>The intelligent suite designed as one: S/4HANA, BW/4HANA, Analytics Cloud, Ariba, SuccessFactors and Concur.</p></div>
-      <div class="cap rv"><span class="n">03</span><b>SAP on AWS</b><p>Re-platforming, S/4HANA migrations and highly available landscapes on AWS, with a cost-optimised foundation.</p></div>
-      <div class="cap rv"><span class="n">04</span><b>SAP security</b><p>SSO with SAML and Kerberos, SSL, RFC and NetWeaver AS security, B2B integration and infrastructure.</p></div>
-      <div class="cap rv"><span class="n">05</span><b>SAP technical (Basis) review</b><p>A health assessment against SAP best practices that goes beyond SAP EarlyWatch Alert.</p></div>
+      <div class="cap rv"><span class="n">01</span><b>Start from your workbook</b><p>Import the cutover Excel you already have. The app calculates every start time from durations and dependencies.</p></div>
+      <div class="cap rv"><span class="n">02</span><b>See the real finish time</b><p>When a step ends early or late, the forecast moves with it. The critical path to go-live is calculated for you.</p></div>
+      <div class="cap rv"><span class="n">03</span><b>Know your downtime</b><p>Business and technical downtime on an hourly timeline, with the shift plan below it and a flag when someone is needed but not available.</p></div>
+      <div class="cap rv"><span class="n">04</span><b>Run the call from Teams</b><p>A card appears in the bridge-call chat when a step is ready. The person responsible presses Start, Done, Failed or Blocked.</p></div>
+      <div class="cap rv"><span class="n">05</span><b>Keep issues with the plan</b><p>Link an issue to the step it affects. A blocking issue holds that step until it is resolved.</p></div>
+      <div class="cap rv"><span class="n">06</span><b>Plan the months before</b><p>Phases, milestones and go or no-go gates, with templates for refreshes, upgrades and migrations.</p></div>
     </div>
-    <div class="btpbox rv">
-      <h3>SAP BTP, designed for the long run</h3>
-      <p>A clear account model and one trusted identity provider make every new subaccount and cloud application simpler, safer and faster to set up.</p>
-      <div class="diagram" aria-label="Example of an SAP BTP reference architecture">
-        <div class="drow"><div class="dbox"><b>Corporate IdP</b><span>Azure AD / Entra ID</span></div><div class="dbox acc"><b>Cloud Identity Services</b><span>SAML, delegated auth</span></div><div class="dbox"><b>Users</b><span>SSO everywhere</span></div></div>
-        <div class="dline">SAP BTP global account</div>
-        <div class="drow"><div class="dbox"><b>Dev subaccount</b><span>build</span></div><div class="dbox"><b>QA subaccount</b><span>test</span></div><div class="dbox"><b>Prod subaccount</b><span>run</span></div></div>
-        <div class="dline">Connectivity</div>
-        <div class="drow"><div class="dbox"><b>Cloud Connector</b><span>secure tunnel</span></div><div class="dbox"><b>S/4HANA</b><span>on AWS or on-premise</span></div><div class="dbox"><b>SAP cloud apps</b><span>SuccessFactors, Ariba</span></div></div>
+    <div class="pbox rv" role="img" aria-label="Example cutover timeline with five steps from Saturday 18:00 to Monday 06:00. Two are completed, the system upgrade is running, and go-live is forecast for Sunday 21:00, one hour later than planned.">
+      <h3>Go-live forecast: Sunday 21:00</h3>
+      <p class="late">1 hour later than planned</p>
+      <div class="tl">
+      <div class="trow axis"><div><span>Sat<br>18:00</span><span>Sun<br>00:00</span><span>Sun<br>06:00</span><span>Sun<br>12:00</span><span>Sun<br>18:00</span><span>Mon<br>00:00</span></div></div>
+      <div class="trow">Stop interfaces<div class="track"><i class="plan" style="left:0.00%;width:8.33%"></i><i class="done" style="left:0.00%;width:6.94%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">Final backup<div class="track"><i class="plan" style="left:8.33%;width:11.11%"></i><i class="done" style="left:6.94%;width:11.11%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">System upgrade<div class="track"><i class="plan" style="left:19.44%;width:27.78%"></i><i class="run" style="left:18.06%;width:20.83%"></i><i class="fc" style="left:38.89%;width:11.11%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">Checks and tests<div class="track"><i class="plan" style="left:47.22%;width:19.44%"></i><i class="fc" style="left:50.00%;width:19.44%"></i><i class="now" style="left:38.89%"></i></div></div>
+      <div class="trow">Reopen to users<div class="track"><i class="plan" style="left:66.67%;width:5.56%"></i><i class="fc" style="left:69.44%;width:5.56%"></i><i class="now" style="left:38.89%"></i></div></div>
       </div>
+      <div class="key"><span><i class="plan"></i>Planned</span><span><i class="done"></i>Completed</span><span><i class="run"></i>Running</span><span><i class="fc"></i>Forecast</span><span><i class="now"></i>Now</span></div>
+      <p class="fine">Illustration with example data.</p>
     </div>
-  </div>
-  <div class="certs rv"><span class="t">Certified:</span><span>SAP on AWS Specialty</span><span>S/4HANA Conversion and Upgrade</span><span>SAP HANA 2.0</span><span>SAP Activate Project Manager</span><span>AWS Solutions Architect</span><span>Well-Architected</span><span>CAPM®</span><span>+6 more</span></div>
-</div></section>
-
-<!-- SELECTED WORK -->
-<section id="work"><div class="wrap">
-  <div class="label"><b>03</b>Selected work</div>
-  <h2 class="h2">Real platforms. Measurable results.</h2>
-  <div class="work">
-    <div class="job rv"><span class="role">SAP Senior Technology Consultant</span><div><h3>HANA memory optimisation</h3><p>Native Storage Extension on a 273 GB table, opening the way to smaller HANA instances in every environment.</p></div><div class="res">99.52%<span>less memory</span></div></div>
-    <div class="job rv"><span class="role">SAP Technical Architect</span><div><h3>Single sign-on for a hybrid landscape</h3><p>SAP Cloud Identity Services federated with Azure AD: new BTP subaccounts and cloud apps now just trust one identity provider.</p></div><div class="res tag">SAML · Kerberos</div></div>
-    <div class="job rv"><span class="role">SAP Technical Architect · Trusted advisor</span><div><h3>Major digital transformation to AWS</h3><p>Main technical contact for SAP on AWS, keeping workloads healthy while reducing cost across PO, GRC, BW/4HANA, xECM and HCM.</p></div><div class="res tag">SAP on AWS</div></div>
-    <div class="job rv"><span class="role">Technical Architect · Cloud Engineer</span><div><h3>Multi-account AWS foundation</h3><p>Business applications and data isolated across accounts, aligned with the Well-Architected pillars.</p></div><div class="res tag">AWS Organizations</div></div>
-  </div>
-</div></section>
-
-<!-- LEARNING PRODUCTS -->
-<section id="learning" class="dark"><div class="wrap">
-  <div class="label"><b>04</b>Learning products</div>
-  <h2 class="h2">Clear communication is a technical skill too.</h2>
-  <p class="lead">The “Speak Like a…” series: short daily courses you practise out loud on your phone, with a natural voice to follow and feedback on every sentence. Made for anyone who understands English but freezes when it is time to speak.</p>
-  <div class="prods">
-    <article class="prod rv"><div class="shot"><img src="img/speak-app.jpg" alt="Speak Like a Leader app"></div>
-      <div class="body"><span class="st"><i style="background:#1F9D5B"></i>Available now · 3 days free</span><h3>Speak Like a Leader</h3><p>English for work: meetings, presentations and calls. 24 days, 15 minutes a day.</p>
-        <div class="tags"><span>English or Portuguese interface</span><span>iPhone and Android</span></div>
-        <div class="go"><a class="btn light" href="https://speak.sharp-answers.com/leader/en/">Visit the course <span class="arr">→</span></a></div></div></article>
-    <article class="prod rv"><div class="shot"><svg class="plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div>
-      <div class="body"><span class="st"><i style="background:#E8A13A"></i>Coming soon</span><h3>Speak Like a Traveler</h3><p>English for travel: airport, hotel, restaurants and the unexpected, practised before you board.</p>
-        <div class="tags"><span>Coming soon</span></div>
-        <div class="go"><a class="btn outline" href="https://speak.sharp-answers.com/traveler/">Join the waiting list <span class="arr">→</span></a></div></div></article>
-    <article class="prod next rv"><div class="body" style="justify-content:center"><span class="st"><i style="background:var(--muted)"></i>More to come</span><h3>Next in the series</h3><p>Job interviews, hospitality and more. One app and one account for every course.</p></div></article>
-  </div>
-</div></section>
-
-<!-- TESTIMONIALS (real quotes from the current site) -->
-<section><div class="wrap">
-  <div class="label"><b>05</b>What people say</div>
-  <div class="quotes">
-    <div class="q rv"><p>“His skills, expertise, and communication helped in planning and executing the project flawlessly. He was a good leader and able to communicate clearly and consciously to the clients.”</p><div class="who">SAP Infrastructure Lead · SAP Partner Consulting, India</div></div>
-    <div class="q rv"><p>“He demonstrated excellent technical skills but also fantastic soft skills. During 2 years, Luiz led a team to support a UK pharma client, demonstrating leadership and autonomy.”</p><div class="who">Partner · SAP Partner Consulting, Portugal</div></div>
   </div>
 </div></section>
 
 <!-- CONTACT -->
-<section id="contact" style="background:var(--wash)"><div class="wrap">
-  <div class="label"><b>06</b>Contact</div>
-  <h2 class="h2">Tell us about your platform.</h2>
+<section id="contact"><div class="wrap">
+  <div class="label"><b>04</b>Contact</div>
+  <h2 class="h2">Ask us anything.</h2>
   <p class="lead">A short message is enough. We usually answer within one working day.</p>
   <div class="cgrid">
     <div class="clist">
-      <a class="citem" href="mailto:info@sharp-answers.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span><span class="ct"><small>Services</small><b>info@sharp-answers.com</b></span></a>
-      <a class="citem" href="mailto:support@sharp-answers.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 1 4 17.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg></span><span class="ct"><small>Learning products</small><b>support@sharp-answers.com</b></span></a>
-      <div class="citem"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ct"><small>Location</small><b>Lisbon, Portugal</b></span></div>
+      <a class="citem" href="mailto:info@sharp-answers.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span><span class="ct"><small>Cutover Pro and everything else</small><b>info@sharp-answers.com</b></span></a>
+      <a class="citem" href="mailto:support@sharp-answers.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 1 4 17.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg></span><span class="ct"><small>Speak Like a Leader and Traveler</small><b>support@sharp-answers.com</b></span></a>
     </div>
     <form class="cform" id="cform">
-      <div class="row2"><label>Name<input name="name" required placeholder="Your name"></label><label>Work email<input name="email" type="email" required placeholder="you@company.com"></label></div>
-      <label>Topic<select name="topic"><option>Technology advisory</option><option>Cloud architecture</option><option>Security and identity</option><option>SAP technical advisory / BTP</option><option>Technical review</option><option>Learning products</option></select></label>
-      <label>Message<textarea name="msg" placeholder="What are you working on?"></textarea></label>
+      <div class="row2"><label>Name<input name="name" required placeholder="Your name"></label><label>Email<input name="email" type="email" required placeholder="you@example.com"></label></div>
+      <label>Product<select name="topic"><option>Speak Like a Leader</option><option>Speak Like a Traveler</option><option>Cutover Pro</option><option>Something else</option></select></label>
+      <label>Message<textarea name="msg" placeholder="How can we help?"></textarea></label>
       <button class="btn accent" type="submit">Send message <span class="arr">→</span></button>
       <p class="fnote">This opens your email app with the message ready to send.</p>
     </form>
@@ -350,19 +313,21 @@ footer a { color: rgba(255,255,255,.75); }
 
 <footer><div class="wrap">
   <img src="img/logo-white.png" alt="Sharp Answers">
-  <nav><a href="#services">Services</a><a href="#sap">SAP Advisory</a><a href="#work">Work</a><a href="#learning">Learning</a><a href="#contact">Contact</a></nav>
-  <span>© 2026 Sharp Answers · Europe. SAP and AWS are trademarks of their respective owners.</span>
+  <nav><a href="#leader">Speak Like a Leader</a><a href="#traveler">Speak Like a Traveler</a><a href="#cutover-pro">Cutover Pro</a><a href="#contact">Contact</a></nav>
+  <span>© 2026 Sharp Answers · Europe. SAP and Microsoft Teams are trademarks of their respective owners.</span>
 </div></footer>
 
 <script>
-
 var cf = document.getElementById("cform");
 cf.addEventListener("submit", function (e) {
   e.preventDefault();
   var f = cf.elements, topic = f.topic.value;
-  var to = topic === "Learning products" ? "support@sharp-answers.com" : "info@sharp-answers.com";
+  var to = topic.indexOf("Speak") === 0 ? "support@sharp-answers.com" : "info@sharp-answers.com";
   var body = f.msg.value + "\n\n" + f.name.value + "\n" + f.email.value;
   location.href = "mailto:" + to + "?subject=" + encodeURIComponent(topic + ": " + f.name.value) + "&body=" + encodeURIComponent(body);
+});
+document.querySelectorAll("[data-topic]").forEach(function (a) {
+  a.addEventListener("click", function () { cf.elements.topic.value = a.dataset.topic; });
 });
 var t = document.querySelectorAll(".rv");
 t.forEach(function (x, k) { x.style.transitionDelay = (k % 4) * 70 + "ms"; });
